@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mini Game</title>
+
+<style>
+  body {
+    margin: 0;
+    background: black;
+    text-align: center;
+    color: white;
+  }
+
+  canvas {
+    background: #071028;
+    display: block;
+    margin: auto;
+  }
+
+  .controls {
+    margin-top: 10px;
+  }
+
+  button {
+    padding: 10px;
+    font-size: 18px;
+  }
+</style>
+</head>
+
+<body>
+
+<h2 id="score">Puntos: 0</h2>
+
+<canvas id="gameCanvas" width="800" height="400"></canvas>
+
+<div class="controls">
+  <button id="leftBtn">⬅️</button>
+  <button id="rightBtn">➡️</button>
+  <button id="jumpBtn">⬆️</button>
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Juego</title>
+  <style>
+    html,body{height:100%;margin:0;background:#111;color:#fff;font-family:Arial,Helvetica,sans-serif}
+    #gameContainer{display:flex;align-items:center;justify-content:center;height:100vh}
+    canvas{background:#0b1a2b;border:4px solid #222;display:block;max-width:100%;height:auto}
+    #ui{position:fixed;left:12px;top:12px;z-index:10}
+    #score{font-weight:bold;font-size:18px}
+    .touch-controls{position:fixed;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:12px;z-index:11}
+    .btn{background:rgba(255,255,255,0.08);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,0.06);padding:12px 18px;border-radius:8px;color:#fff;font-weight:700}
+    @media(min-width:700px){.touch-controls{display:none}}
+  </style>
+</head>
+<body>
+  <div id="gameContainer">
+    <canvas id="gameCanvas" width="800" height="450"></canvas>
+  </div>
+
+  <div id="ui">
+    <div id="score">Puntos: 0</div>
+  </div>
+
+  <div class="touch-controls">
+    <button class="btn" id="leftBtn">⬅</button>
+    <button class="btn" id="jumpBtn">▲ Salto</button>
+    <button class="btn" id="rightBtn">➡</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

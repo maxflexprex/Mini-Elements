@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Configuración</title>
+  <style>
+    html,body{height:100%;margin:0;font-family:Arial,Helvetica,sans-serif;background:#0b1020;color:#fff}
+    .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px}
+    .card{width:min(920px,100%);background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.08);border-radius:16px;backdrop-filter:blur(8px);padding:22px}
+    h1{margin:0 0 14px;font-size:30px}
+    .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    label{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);padding:10px 12px;border-radius:12px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Configuración</h1>
+      <div class="row">
+        <label>Volumen <input type="range" min="0" max="100" value="60" /></label>
+        <label>Vibración <input type="checkbox" checked /></label>
+        <label>Calidad <select><option>Alta</option><option>Media</option><option>Baja</option></select></label>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

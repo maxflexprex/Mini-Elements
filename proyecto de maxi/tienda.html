@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tienda</title>
+  <style>
+    html,body{height:100%;margin:0;font-family:Arial,Helvetica,sans-serif;background:#0b1020;color:#fff}
+    .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px}
+    .card{width:min(920px,100%);background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.08);border-radius:16px;backdrop-filter:blur(8px);padding:22px}
+    h1{margin:0 0 14px;font-size:30px}
+    a{color:#9ad1ff;text-decoration:none;font-weight:800}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:14px}
+    .item{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);border-radius:14px;overflow:hidden}
+    .item img{width:100%;height:180px;object-fit:cover;display:block}
+    .item .name{padding:10px 12px;font-weight:800}
+    button{cursor:pointer;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.08);color:#fff;padding:10px 12px;border-radius:12px;font-weight:800;margin:0 12px 12px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Tienda</h1>
+      <div><a href="menu.html">← Volver al menú</a></div>
+
+      <div class="grid">
+        <div class="item">
+          <img src="qodo/agents/ChatGPT Image 24 mar 2026 03_50_48 p.m..png" alt="Personaje 1" />
+          <div class="name">Personaje 1</div>
+          <button onclick="alert('Comprado (demo)')">Comprar</button>
+        </div>
+        <div class="item">
+          <img src=".qodo/agents/ChatGPT Image 24 mar 2026 04_13_24 p.m..png" alt="Personaje 2" />
+          <div class="name">Personaje 2</div>
+          <button onclick="alert('Comprado (demo)')">Comprar</button>
+        </div>
+        <div class="item">
+          <img src="qodo/agents/ChatGPT Image 24 mar 2026 04_22_34 p.m..png" alt="Personaje 3" />
+          <div class="name">Personaje 3</div>
+          <button onclick="alert('Comprado (demo)')">Comprar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
