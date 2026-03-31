@@ -1,0 +1,131 @@
+:root {
+  --bg: #05070f;
+  --panel: #101426cc;
+  --accent: #5fd1ff;
+  --text: #e8eefb;
+  --danger: #ff5f74;
+  --ok: #4be19c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, #162245, var(--bg) 65%);
+}
+
+.app {
+  width: min(1024px, 100%);
+  margin: 0 auto;
+  padding: 1rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.hud {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  gap: 0.75rem;
+}
+
+.hud__item {
+  background: var(--panel);
+  border: 1px solid #ffffff1c;
+  border-radius: 0.85rem;
+  padding: 0.7rem 0.85rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.75;
+}
+
+.canvas-frame {
+  position: relative;
+  border-radius: 0.9rem;
+  overflow: hidden;
+  border: 1px solid #ffffff2e;
+  box-shadow: 0 10px 30px #0008;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: linear-gradient(180deg, #1d3060 0%, #111a34 60%, #151010 100%);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: #050814dc;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  text-align: center;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.btn {
+  border: 1px solid #ffffff30;
+  background: #1a2447;
+  color: var(--text);
+  border-radius: 0.65rem;
+  padding: 0.65rem 1rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn:hover {
+  background: #243166;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn--small {
+  padding-inline: 0.8rem;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.help {
+  margin: 0;
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
+
+kbd {
+  background: #0d1330;
+  border: 1px solid #ffffff2e;
+  border-radius: 0.3rem;
+  padding: 0.05rem 0.35rem;
+}
+
+@media (max-width: 720px) {
+  .hud {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .btn--small {
+    grid-column: span 2;
+  }
+}
