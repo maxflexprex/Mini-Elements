@@ -1,47 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-<meta charset="UTF-8">
-<title>Mini Game</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Elements — Arena</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hud">
+        <div class="hud__item">
+          <span class="label">Puntos</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="hud__item">
+          <span class="label">Vida</span>
+          <strong id="health">3</strong>
+        </div>
+        <div class="hud__item">
+          <span class="label">Racha</span>
+          <strong id="streak">x1</strong>
+        </div>
+        <button id="pauseBtn" class="btn btn--small" type="button">Pausar</button>
+      </header>
 
-<style>
-  body {
-    margin: 0;
-    background: black;
-    text-align: center;
-    color: white;
-  }
+      <section class="canvas-frame">
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+        <div id="overlay" class="overlay hidden" aria-live="polite">
+          <h1 id="overlayTitle">Mini Elements</h1>
+          <p id="overlayText">Presiona Enter para comenzar.</p>
+          <button id="restartBtn" class="btn" type="button">Reiniciar partida</button>
+        </div>
+      </section>
 
-  canvas {
-    background: #071028;
-    display: block;
-    margin: auto;
-  }
+      <section class="controls">
+        <button id="leftBtn" class="btn" type="button">⬅</button>
+        <button id="jumpBtn" class="btn" type="button">▲</button>
+        <button id="shootBtn" class="btn" type="button">⚡</button>
+        <button id="rightBtn" class="btn" type="button">➡</button>
+      </section>
 
-  .controls {
-    margin-top: 10px;
-  }
+      <p class="help">
+        Teclado: mover (<kbd>A</kbd>/<kbd>D</kbd> o flechas), saltar (<kbd>W</kbd>/<kbd>↑</kbd>),
+        disparar (<kbd>J</kbd>), pausar (<kbd>P</kbd>).
+      </p>
+    </main>
 
-  button {
-    padding: 10px;
-    font-size: 18px;
-  }
-</style>
-</head>
-
-<body>
-
-<h2 id="score">Puntos: 0</h2>
-
-<canvas id="gameCanvas" width="800" height="400"></canvas>
-
-<div class="controls">
-  <button id="leftBtn">⬅️</button>
-  <button id="rightBtn">➡️</button>
-  <button id="jumpBtn">⬆️</button>
-</div>
-
-<script src="game.js"></script>
-
-</body>
+    <script src="game.js"></script>
+  </body>
 </html>
